@@ -1,0 +1,105 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #61a0af;
+}
+
+#unity-container {
+    position: absolute;
+}
+
+#unity-container.unity-desktop {
+    height: 100%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#unity-container.unity-mobile {
+    position: fixed;
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 9 / 16;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#unity-canvas {
+    width: 100%;
+    height: 100%;
+    background: #FFFFFF;
+}
+
+.unity-mobile #unity-canvas {
+    width: 100%;
+    height: 100%;
+}
+
+#unity-loading-bar {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+
+#unity-progress-bar-empty {
+    width: 141px;
+    height: 18px;
+    margin-top: 10px;
+    margin-left: 6.5px;
+    background-color: #444; /* Replaced image with solid CSS color */
+    border-radius: 4px;
+}
+
+#unity-progress-bar-full {
+    width: 0%;
+    height: 18px;
+    background-color: #fff; /* Replaced image with solid CSS color */
+    border-radius: 4px;
+}
+
+#unity-footer {
+  position: absolute;
+  bottom: 10px;   
+  right: 10px;    
+}
+
+#unity-build-title {
+    float: right;
+    margin-right: 10px;
+    line-height: 38px;
+    font-family: arial;
+    font-size: 18px;
+}
+
+#unity-fullscreen-button {
+    cursor: pointer;
+    float: right;
+    width: 38px;
+    height: 38px;
+    background-color: rgba(0, 0, 0, 0.3); /* Replaced image with solid CSS color */
+    border-radius: 4px;
+}
+
+#unity-warning {
+    position: absolute;
+    left: 50%;
+    top: 5%;
+    transform: translate(-50%);
+    background: white;
+    padding: 10px;
+    display: none;
+}
+
+#unity-canvas:fullscreen {
+  width: auto;
+  height: 100vh;       
+  aspect-ratio: 9 / 16;
+  margin: auto;
+  display: block;
+  max-height: 100vh;
+  max-width: 100vw;
+  background: black;   
+}
